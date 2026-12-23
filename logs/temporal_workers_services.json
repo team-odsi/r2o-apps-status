@@ -2,82 +2,82 @@
   {
     "key": "burn",
     "title": "Burn",
-    "status": "inactive",
-    "statusCode": 503,
+    "status": "active",
+    "statusCode": 200,
     "taskQueue": "burn_scars-tq",
-    "workflowPollers": 0,
-    "activityPollers": 0
+    "workflowPollers": 15,
+    "activityPollers": 15
   },
   {
     "key": "crater_nac",
     "title": "Crater Nac",
-    "status": "inactive",
-    "statusCode": 503,
+    "status": "active",
+    "statusCode": 200,
     "taskQueue": "crater_detection_nac-tq",
-    "workflowPollers": 0,
-    "activityPollers": 0
+    "workflowPollers": 2,
+    "activityPollers": 2
   },
   {
     "key": "crater_wac",
     "title": "Crater Wac",
-    "status": "inactive",
-    "statusCode": 503,
+    "status": "active",
+    "statusCode": 200,
     "taskQueue": "crater_detection_wac-tq",
-    "workflowPollers": 0,
-    "activityPollers": 0
+    "workflowPollers": 2,
+    "activityPollers": 2
   },
   {
     "key": "crop",
     "title": "Crop",
-    "status": "inactive",
-    "statusCode": 503,
+    "status": "active",
+    "statusCode": 200,
     "taskQueue": "crop_classification-tq",
-    "workflowPollers": 0,
-    "activityPollers": 0
+    "workflowPollers": 10,
+    "activityPollers": 10
   },
   {
     "key": "flood",
     "title": "Flood",
-    "status": "inactive",
-    "statusCode": 503,
+    "status": "active",
+    "statusCode": 200,
     "taskQueue": "floods-tq",
-    "workflowPollers": 0,
-    "activityPollers": 0
+    "workflowPollers": 15,
+    "activityPollers": 15
   },
   {
     "key": "ice_prospectivity",
     "title": "Ice Prospectivity",
-    "status": "inactive",
-    "statusCode": 503,
+    "status": "active",
+    "statusCode": 200,
     "taskQueue": "ice_prospectivity-tq",
-    "workflowPollers": 0,
-    "activityPollers": 0
+    "workflowPollers": 2,
+    "activityPollers": 2
   },
   {
     "key": "imp_segmentation",
     "title": "Imp Segmentation",
-    "status": "inactive",
-    "statusCode": 503,
+    "status": "active",
+    "statusCode": 200,
     "taskQueue": "imp_segmentation-tq",
-    "workflowPollers": 0,
-    "activityPollers": 0
+    "workflowPollers": 2,
+    "activityPollers": 2
   },
   {
     "key": "orchestrator",
     "title": "Orchestrator",
-    "status": "inactive",
-    "statusCode": 503,
+    "status": "active",
+    "statusCode": 200,
     "taskQueue": "orchestrator-tq",
-    "workflowPollers": 0,
-    "activityPollers": 0
+    "workflowPollers": 5,
+    "activityPollers": 5
   },
   {
     "key": "surya",
     "title": "Surya",
-    "status": "inactive",
-    "statusCode": 503,
+    "status": "active",
+    "statusCode": 200,
     "taskQueue": "surya_rollout-tq",
-    "workflowPollers": 0,
-    "activityPollers": 0
+    "workflowPollers": 1,
+    "activityPollers": 1
   }
 ]
